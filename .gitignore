@@ -1,0 +1,19 @@
+# MATLAB / Simulink generated
+*.asv
+*.autosave
+*.m~
+*.slxc
+slprj/
+*_grt_rtw/
+*.mexw64
+*.log
+*.mat
+
+# Not yours / too big
+QUARC FILES/
+*.zip
+*.mp4
+
+# Windows
+Thumbs.db
+Desktop.ini
